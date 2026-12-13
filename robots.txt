@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://athos2113.github.io/Fillvisa-Templates/sitemap.xml
