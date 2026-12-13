@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Fillvisa Templates</title>
-    <link href="https://athos2113.github.io/Fillvisa-Templates/feed.xml" rel="self" />
-    <link href="https://athos2113.github.io/Fillvisa-Templates" />
+    <link href="https://templates.fillvisa.com/feed.xml" rel="self" />
+    <link href="https://templates.fillvisa.com" />
     <updated>2026-12-12T18:38:52+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
-    <id>https://athos2113.github.io/Fillvisa-Templates</id>
+    <id>https://templates.fillvisa.com</id>
 
     <entry>
         <title>DS-160 walkthrough</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/ds-160-walkthrough/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/ds-160-walkthrough/</id>
+        <link href="https://templates.fillvisa.com/ds-160-walkthrough/"/>
+        <id>https://templates.fillvisa.com/ds-160-walkthrough/</id>
             <category term="Form Autopsy"/>
 
         <updated>2026-12-12T18:38:00+05:30</updated>
@@ -56,8 +56,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/using-bookmarklets-to-autofill-government-form/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/using-bookmarklets-to-autofill-government-form/</id>
+        <link href="https://templates.fillvisa.com/using-bookmarklets-to-autofill-government-form/"/>
+        <id>https://templates.fillvisa.com/using-bookmarklets-to-autofill-government-form/</id>
             <category term="Law + UX"/>
             <category term="Automation"/>
 
@@ -76,7 +76,7 @@
 <p>At <a href="https://fillvisa.com/">Fillvisa</a>, I've been working on making immigration forms easier to complete.</p>
 <p>One particularly interesting engineering challenge has been transferring information from our modern web forms into government portals that weren't designed for third-party integrations.</p>
 <p>The solution? <strong>A bookmarklet.</strong></p>
-<figure class="post__image"><img loading="lazy"  src="https://athos2113.github.io/Fillvisa-Templates/media/posts/24/ds160-personal-1-walkthrough-3.png" alt="" width="2688" height="3174" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xs.png 640w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-sm.png 768w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-md.png 1024w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-lg.png 1366w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xl.png 1600w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/24/responsive/ds160-personal-1-walkthrough-3-2xl.png 1920w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://templates.fillvisa.com/media/posts/24/ds160-personal-1-walkthrough-3.png" alt="" width="2688" height="3174" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xs.png 640w ,https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-sm.png 768w ,https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-md.png 1024w ,https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-lg.png 1366w ,https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xl.png 1600w ,https://templates.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-2xl.png 1920w"></figure>
 <p> </p>
 <p>Yes, that old browser technology from the early days of the web. Here's why I chose it over building a browser extension, and how we're using it for immigration forms.</p>
 <div class="post__toc">
@@ -204,8 +204,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/all-fillvisa-forms-are-now-free-and-open-source/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/all-fillvisa-forms-are-now-free-and-open-source/</id>
+        <link href="https://templates.fillvisa.com/all-fillvisa-forms-are-now-free-and-open-source/"/>
+        <id>https://templates.fillvisa.com/all-fillvisa-forms-are-now-free-and-open-source/</id>
             <category term="Making Fillvisa"/>
 
         <updated>2026-10-08T11:43:03+05:30</updated>
@@ -318,8 +318,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/</id>
+        <link href="https://templates.fillvisa.com/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/"/>
+        <id>https://templates.fillvisa.com/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-18T02:00:17+05:30</updated>
@@ -375,8 +375,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/</id>
+        <link href="https://templates.fillvisa.com/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/"/>
+        <id>https://templates.fillvisa.com/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T11:23:59+05:30</updated>
@@ -432,8 +432,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/100000-fake-degrees/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/100000-fake-degrees/</id>
+        <link href="https://templates.fillvisa.com/100000-fake-degrees/"/>
+        <id>https://templates.fillvisa.com/100000-fake-degrees/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T11:11:26+05:30</updated>
@@ -490,8 +490,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/the-docketwise-breach-should-alarm-every-immigration-professional/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/the-docketwise-breach-should-alarm-every-immigration-professional/</id>
+        <link href="https://templates.fillvisa.com/the-docketwise-breach-should-alarm-every-immigration-professional/"/>
+        <id>https://templates.fillvisa.com/the-docketwise-breach-should-alarm-every-immigration-professional/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T10:52:35+05:30</updated>
@@ -556,8 +556,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/how-to-fill-pdf-forms-in-the-browser-using-pdf-lib/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/how-to-fill-pdf-forms-in-the-browser-using-pdf-lib/</id>
+        <link href="https://templates.fillvisa.com/how-to-fill-pdf-forms-in-the-browser-using-pdf-lib/"/>
+        <id>https://templates.fillvisa.com/how-to-fill-pdf-forms-in-the-browser-using-pdf-lib/</id>
             <category term="Making Fillvisa"/>
             <category term="Automation"/>
 
@@ -761,8 +761,8 @@ URL.revokeObjectURL(url); // clean up</code></pre>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/the-forgotten-web-tool-that-can-finally-fix-government-forms/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/the-forgotten-web-tool-that-can-finally-fix-government-forms/</id>
+        <link href="https://templates.fillvisa.com/the-forgotten-web-tool-that-can-finally-fix-government-forms/"/>
+        <id>https://templates.fillvisa.com/the-forgotten-web-tool-that-can-finally-fix-government-forms/</id>
             <category term="Automation"/>
 
         <updated>2026-05-18T22:03:35+05:30</updated>
@@ -865,8 +865,8 @@ URL.revokeObjectURL(url); // clean up</code></pre>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://athos2113.github.io/Fillvisa-Templates/why-the-ds-160-website-keeps-glitching/"/>
-        <id>https://athos2113.github.io/Fillvisa-Templates/why-the-ds-160-website-keeps-glitching/</id>
+        <link href="https://templates.fillvisa.com/why-the-ds-160-website-keeps-glitching/"/>
+        <id>https://templates.fillvisa.com/why-the-ds-160-website-keeps-glitching/</id>
             <category term="Form Autopsy"/>
 
         <updated>2026-05-18T21:04:11+05:30</updated>
@@ -878,7 +878,7 @@ URL.revokeObjectURL(url); // clean up</code></pre>
         <content type="html">
             <![CDATA[
                 <p>Why does the U.S Visa website (DS-160 website) still glitch in modern browsers? The obvious answer is: “because the website is old.” But the more interesting answer is architectural.</p>
-<figure class="post__image"><img loading="lazy"  src="https://athos2113.github.io/Fillvisa-Templates/media/posts/10/portal.PNG" alt="" width="951" height="471" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-xs.PNG 640w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-sm.PNG 768w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-md.PNG 1024w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-lg.PNG 1366w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-xl.PNG 1600w ,https://athos2113.github.io/Fillvisa-Templates/media/posts/10/responsive/portal-2xl.PNG 1920w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://templates.fillvisa.com/media/posts/10/portal.PNG" alt="" width="951" height="471" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://templates.fillvisa.com/media/posts/10/responsive/portal-xs.PNG 640w ,https://templates.fillvisa.com/media/posts/10/responsive/portal-sm.PNG 768w ,https://templates.fillvisa.com/media/posts/10/responsive/portal-md.PNG 1024w ,https://templates.fillvisa.com/media/posts/10/responsive/portal-lg.PNG 1366w ,https://templates.fillvisa.com/media/posts/10/responsive/portal-xl.PNG 1600w ,https://templates.fillvisa.com/media/posts/10/responsive/portal-2xl.PNG 1920w"></figure>
 <p> </p>
 <h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">DS-160 Portal Architecture</h3>
 <p>The DS-160 lives at <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]"><a href="ceac.state.gov/genniv/">ceac.state.gov/genniv/</a></code> and is a classic ASP.NET WebForms application running on Microsoft's IIS stack. Here's what's under the hood:</p>
