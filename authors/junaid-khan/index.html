@@ -1,50 +1,173 @@
 <!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Author: Junaid Khan - Fillvisa Templates</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://fillvisa.com/templates/feed.xml" title="Fillvisa Templates - RSS"><link rel="alternate" type="application/json" href="https://fillvisa.com/templates/feed.json" title="Fillvisa Templates - JSON"><meta property="og:title" content="Junaid Khan"><meta property="og:image" content="https://fillvisa.com/templates/media/website/twitter.svg"><meta property="og:image:width" content="89"><meta property="og:image:height" content="91"><meta property="og:site_name" content="Customize ready-made guides for your audience."><meta property="og:description" content="Customize ready-made guides for your audience."><meta property="og:url" content="https://fillvisa.com/templates/authors/junaid-khan/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://fillvisa.com/templates/media/website/twitter-2.svg" type="image/x-icon"><link rel="preload" href="https://fillvisa.com/templates/assets/dynamic/fonts/robotoflex/robotoflex.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://fillvisa.com/templates/assets/dynamic/fonts/rubik/rubik.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://fillvisa.com/templates/assets/dynamic/fonts/rubik/rubik-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/style.css?v&#x3D;5e48a60ab5103a79ea8850ae81f36934"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Fillvisa Templates","logo":"https://fillvisa.com/templates/media/website/twitter.svg","url":"https://fillvisa.com/templates/","sameAs":["https://x.com/fillvisa"]}</script><noscript><style>img[loading] {
                     opacity: 1;
                 }</style></noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;display=swap"><script>(() => {
- function init(){
- const hero=document.querySelector('.hero__content .wrapper'),logo=document.querySelector('.top .logo');
- if(!hero||!logo||document.querySelector('.ix-nav,.ix-crumb'))return;
- const root=logo.href, tags={'automation':'Automation','form-autopsy':'Form Autopsy','law-ux':'Law + UX','making-fillvisa':'Making Fillvisa'};
- const known={"100000-fake-degrees":"law-ux","how-fillvisa-works":"making-fillvisa","all-fillvisa-forms-are-now-free-and-open-source":"making-fillvisa","why-the-ds-160-website-keeps-glitching":"form-autopsy","why-fillvisa-is-free-forever":"making-fillvisa","the-forgotten-web-tool-that-can-finally-fix-government-forms":"automation","the-world-cup-fast-pass-visa-isnt-what-you-think-it-is":"law-ux","pricing-philosophy":"making-fillvisa","you-dont-need-adobe-acrobat":"automation","the-docketwise-breach-should-alarm-every-immigration-professional":"law-ux","germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means":"law-ux","using-bookmarklets-to-autofill-government-form":"law-ux","how-to-fill-pdf-forms-in-the-browser-using-pdf-lib":"making-fillvisa"};
- const slug=url=>new URL(url,location.href).pathname.split('/').filter(Boolean).pop();
- const bar=document.createElement('nav');
- function link(key,label){
- const a=document.createElement('a');a.href=key?new URL('tags/'+key+'/',root).href:root;
- a.textContent=label;bar.append(a);return a;
- }
- if(document.body.matches('.post-template')){
- bar.className='ix-crumb';bar.setAttribute('aria-label','Breadcrumb');link('','Blog');
- const key=known[slug(location.href)];
- if(key){bar.append(' / ');link(key,tags[key])}
- hero.prepend(bar);return;
- }
- if(!document.body.matches('.home-template,.tag-template,.author-template'))return;
- const grid=document.querySelector('div.wrapper.feed');if(!grid)return;
- const active=document.body.matches('.tag-template')?slug(location.href):'';
- bar.className='ix-nav';bar.setAttribute('aria-label','Blog topics');
- const q=document.createElement('input');q.type='search';q.placeholder='Search this page';q.setAttribute('aria-label',q.placeholder);bar.append(q);
- for(const [key,label] of Object.entries({'':'Latest Posts',...tags})){
- const a=link(key,label);if(key===active&&!document.body.matches('.author-template'))a.setAttribute('aria-current','page');
- }
- hero.append(bar);
- const cards=[...grid.querySelectorAll(':scope > article')];
- const colors=[['#e3e5ff','#5046c9'],['#ffebd6','#b54822'],['#d6f4ea','#08745e'],['#f9e0ee','#a12c67'],['#dceeff','#205daa']];
- const icons=['M8 5H4v14h4M16 5h4v14h-4M8 12h8M12 8v8','M4 3h12l4 4v14H4z M8 9h5M8 13h8M8 17h6','M3 12h18M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 3q-8 9 0 18q8-9 0-18','M3 5h18v14H3z M3 5l9 8 9-8','M3 12l6 6L21 5'];
- cards.forEach((card,i)=>{
- const a=card.querySelector('.feed__title a');if(!a)return;
- const key=active||known[slug(a.href)],meta=card.querySelector('.feed__meta');
- if(meta&&tags[key])meta.prepend(tags[key]+' · ');
- if(card.querySelector('.feed__image'))return;
- const [bg,ink]=colors[i%5],art=document.createElement('div');
- art.className='ix-art';art.setAttribute('aria-hidden','true');
- art.innerHTML=`<svg viewBox="0 0 400 225" width="100%" height="100%"><rect width="400" height="225" fill="${bg}"/><g fill="none" stroke="${ink}" opacity=".24"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(${i%2?8:-8} 200 112)"><rect x="142" y="60" width="124" height="124" rx="20" fill="${ink}"/><rect x="138" y="50" width="124" height="124" rx="20" fill="white" stroke="${ink}" stroke-width="2"/><path transform="translate(164 76) scale(3)" d="${icons[i%5]}" stroke="${ink}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
- card.prepend(art);
- });
- const empty=document.createElement('p');empty.className='ix-empty';empty.hidden=true;empty.textContent='No matching posts on this page.';empty.setAttribute('role','status');grid.append(empty);
- q.addEventListener('input',()=>{const term=q.value.trim().toLowerCase();grid.classList.toggle('ix-filter',!!term);cards.forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(term));empty.hidden=cards.some(c=>!c.hidden)});
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-})();</script><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/catalog.css"><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/form-template.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/site-navbar.css"></head><body class="author-template"><header class="fv-site-header js-header"><nav class="fv-site-nav" aria-label="Main navigation"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/templates/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><ul class="fv-site-links fv-site-links--desktop"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul><button class="fv-site-toggle" type="button" aria-label="Open menu" aria-controls="fv-site-drawer" aria-expanded="false" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav><dialog id="fv-site-drawer" class="fv-site-drawer" aria-label="Navigation menu"><div class="fv-site-drawer-head"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/templates/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><button class="fv-site-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><nav aria-label="Mobile navigation"><ul class="fv-site-links"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul></nav></dialog></header><script defer="defer" src="https://fillvisa.com/templates/assets/js/site-navbar.js"></script><main class="page page--author"><div class="hero hero--noimage"><header class="hero__content hero__content--centered"><div class="wrapper"><img src="https://fillvisa.com/templates/media/website/junaid.png" loading="lazy" height="744" width="695" class="page--author__avatar" alt="Junaid Khan"><div><h1>Junaid Khan <sup>(14)</sup></h1><div class="page__desc"><p>Founder of Fillvisa</p></div><div class="page--author__website"><a href="https://www.linkedin.com/in/junaid-kh/" target="_blank" rel="nofollow noreferrer noopener" class="btn btn--icon"><span>Visit website</span> <svg height="18" width="18" aria-hidden="true"><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#website"/></svg></a></div></div></div></header></div><div class="wrapper feed"><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-12-12T18:38" class="feed__date">December 12, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/ds-160-walkthrough/">DS-160 walkthrough</a></h2></header><p>Explore this shared DS-160 walkthrough in the embedded preview, or open it directly in Fillvisa.</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-10-28T15:43" class="feed__date">October 28, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/using-bookmarklets-to-autofill-government-form/">Using a Bookmarklet to Populate Legacy Government Web Forms</a></h2></header><p>Sometimes, the simplest technology is the best solution. If you've ever filled out a government form online, you've probably experienced this: You spend 15-20 minutes entering information, move to the next page, and suddenly the website logs you out. Or worse, you encounter an unexpected&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-10-08T11:43" class="feed__date">October 8, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/all-fillvisa-forms-are-now-free-and-open-source/">All Fillvisa Forms Are Now Free &amp; Open Source 🎉</a></h2></header><p>No more locked forms. No more paywalls. Every immigration form is now available to everyone. We're making a big change to how Fillvisa works. Previously, Fillvisa offered family-based immigration forms for free, while certain forms, particularly employment-based immigration forms, were exclusively available through Fillvisa Plus.</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-06-18T02:00" class="feed__date">June 18, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/">The World Cup &quot;Fast Pass&quot; Visa Isn&#x27;t What You Think It Is</a></h2></header><p>Millions of fans around the world are discovering that a football ticket doesn't come with a guaranteed entry stamp. Here's what the US visa system actually requires - and where it's already failing. The 2026 FIFA World Cup kicks off June 11 across 16 host&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-06-08T11:23" class="feed__date">June 8, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/">Germany and France Just Made Life Easier for Indian Travelers. Here&#x27;s What It Actually Means.</a></h2></header><p>Two of Europe's biggest aviation hubs dropped the airport transit visa requirement for Indian passport holders within weeks of each other. The practical implications go beyond booking convenience. Two changes, two months apart, from two of Europe's largest travel economies - and together they represent&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-06-08T11:11" class="feed__date">June 8, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/100000-fake-degrees/">100,000 Fake Degrees. One Printing Press in Tamil Nadu. And the H-1B Program in the Crosshairs Again.</a></h2></header><p>What the India credential fraud bust actually says - and what it doesn't - about the visa program at the center of American immigration politics. In December 2025, Kerala Police dismantled one of the largest academic fraud networks ever uncovered in India. Eleven suspects were&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-06-08T10:52" class="feed__date">June 8, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/the-docketwise-breach-should-alarm-every-immigration-professional/">The DocketWise Breach Should Alarm Every Immigration Professional</a></h2></header><p>143,480 clients. Seven months of silence. A supply chain failure hiding inside the software your firm trusted. A data breach at DocketWise - one of the most widely used immigration case management platforms in the United States - has exposed the personal records of over&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-05-21T01:08" class="feed__date">May 21, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/how-to-fill-pdf-forms-in-the-browser-using-pdf-lib/">How to Fill PDF Forms in the Browser Using pdf-lib</a></h2></header><p>PDF forms are everywhere - government applications, tax documents, legal contracts. And for most of the web's history, filling them programmatically meant server-side processing: upload the file, run it through a Python or Java library, download the result. That's no longer the only option. pdf-lib&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-05-18T22:03" class="feed__date">May 18, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/the-forgotten-web-tool-that-can-finally-fix-government-forms/">The Forgotten Web Tool That Can Finally Fix Government Forms</a></h2></header><p>There's a tiny piece of browser technology that most people have never heard of. It doesn't require an extension. It doesn't require an account. It doesn't require installation in any traditional sense. It's been sitting inside every major browser for over two decades, largely ignored&hellip;</p></div></article><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-05-18T21:04" class="feed__date">May 18, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/why-the-ds-160-website-keeps-glitching/">Why the DS-160 Website Keeps Glitching</a></h2></header><p>Why does the U.S Visa website (DS-160 website) still glitch in modern browsers? The obvious answer is: “because the website is old.” But the more interesting answer is architectural. The DS-160 lives at ceac.state.gov/genniv/ and is a classic ASP.NET WebForms application running on Microsoft's IIS&hellip;</p></div></article><article class="feed__item feed__item--centered"><figure class="feed__image"><img src="https://fillvisa.com/templates/media/posts/6/Turning-USCIS-PDFs-Into-Smart-Web-Forms.png" srcset="https://fillvisa.com/templates/media/posts/6/responsive/Turning-USCIS-PDFs-Into-Smart-Web-Forms-xs.png 640w, https://fillvisa.com/templates/media/posts/6/responsive/Turning-USCIS-PDFs-Into-Smart-Web-Forms-sm.png 768w, https://fillvisa.com/templates/media/posts/6/responsive/Turning-USCIS-PDFs-Into-Smart-Web-Forms-md.png 1024w" sizes="(min-width: 600px) calc(4.38vw + 143px), 87.86vw" loading="lazy" height="540" width="960" alt=""></figure><div class="feed__content"><header><div class="feed__meta"><time datetime="2025-11-29T00:09" class="feed__date">November 29, 2025</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/how-fillvisa-works/">How Fillvisa Works: Turning USCIS PDFs Into Smart Web Forms</a></h2></header><p>Fillvisa helps immigrants easily fill USCIS forms. The traditional method - filling the PDF using Adobe is very difficult and oftentimes break; In this article, I've shared how I built Fillvisa forms. If you are a legaltech enthusiast, or, just curious about how Fillvisa works,&hellip;</p></div></article><article class="feed__item feed__item--centered"><figure class="feed__image"><img src="https://fillvisa.com/templates/media/posts/4/Pricing-Philosophy.png" srcset="https://fillvisa.com/templates/media/posts/4/responsive/Pricing-Philosophy-xs.png 640w, https://fillvisa.com/templates/media/posts/4/responsive/Pricing-Philosophy-sm.png 768w, https://fillvisa.com/templates/media/posts/4/responsive/Pricing-Philosophy-md.png 1024w" sizes="(min-width: 600px) calc(4.38vw + 143px), 87.86vw" loading="lazy" height="540" width="960" alt=""></figure><div class="feed__content"><header><div class="feed__meta"><time datetime="2025-11-27T14:58" class="feed__date">November 27, 2025</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/pricing-philosophy/">Pricing Philosophy</a></h2></header><p>Ungated Freemium Fillvisa is "free forever". You can use the software for free, no email required, and it runs completely on your browser (no data saved). For lawyers and legal professionals, we have a paid version - Fillvisa Plus. This framework is called "ungated freemium".</p></div></article><article class="feed__item feed__item--centered"><figure class="feed__image"><img src="https://fillvisa.com/templates/media/posts/3/Adobe-2.png" srcset="https://fillvisa.com/templates/media/posts/3/responsive/Adobe-2-xs.png 640w, https://fillvisa.com/templates/media/posts/3/responsive/Adobe-2-sm.png 768w, https://fillvisa.com/templates/media/posts/3/responsive/Adobe-2-md.png 1024w" sizes="(min-width: 600px) calc(4.38vw + 143px), 87.86vw" loading="lazy" height="540" width="960" alt=""></figure><div class="feed__content"><header><div class="feed__meta"><time datetime="2025-11-07T12:56" class="feed__date">November 7, 2025</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/you-dont-need-adobe-acrobat/">You Dont Need Adobe Acrobat Standard to Fill Immigration Forms</a></h2></header><p>USCIS PDFs are broken (kinda) If you’ve ever tried opening a USCIS form directly in your browser, you already know what happens. You can techincally view the form, but, you cannot fill the form. Modern browsers cannot help you fill the PDF form because USCIS&hellip;</p></div></article><article class="feed__item feed__item--centered"><figure class="feed__image"><img src="https://fillvisa.com/templates/media/posts/1/Why-Fillvisa-is-Free-Forever.png" srcset="https://fillvisa.com/templates/media/posts/1/responsive/Why-Fillvisa-is-Free-Forever-xs.png 640w, https://fillvisa.com/templates/media/posts/1/responsive/Why-Fillvisa-is-Free-Forever-sm.png 768w, https://fillvisa.com/templates/media/posts/1/responsive/Why-Fillvisa-is-Free-Forever-md.png 1024w" sizes="(min-width: 600px) calc(4.38vw + 143px), 87.86vw" loading="lazy" height="540" width="960" alt=""></figure><div class="feed__content"><header><div class="feed__meta"><time datetime="2025-11-03T11:45" class="feed__date">November 3, 2025</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/why-fillvisa-is-free-forever/">Why Fillvisa is Free Forever</a></h2></header><p>USCIS PDFs are broken If you have ever tried opening a USCIS form on your computer, you already know the frustration. You can't fill the form on your web browser, you need to download special software. Some forms simply refuse to accept your inputs. Some&hellip;</p></div></article></div></main><footer class="footer"><div class="wrapper"><div class="footer__copyright"><p>Fillvisa</p></div><div class="footer__social"><a href="https://x.com/fillvisa" aria-label="X"><svg><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#twitter"/></svg></a></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://fillvisa.com/templates/assets/js/scripts.min.js?v&#x3D;ffcbea6c02c8178d10092962b235a5b0"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'overlay',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+    function init() {
+        const hero = document.querySelector('.hero__content .wrapper'),
+            logo = document.querySelector('.top .logo');
+
+        if (!hero || !logo || document.querySelector('.ix-nav,.ix-crumb')) return;
+
+        const root = logo.href,
+            tags = {
+                'walkthroughs': 'Walkthroughs',
+                'sample-forms': 'Sample Forms',
+                'client-intake': 'Client Intake',
+                'common-mistakes': 'Common Mistakes'
+            };
+
+        const slug = url => new URL(url, location.href)
+            .pathname.split('/').filter(Boolean).pop();
+
+        function getTag(element) {
+            const links = element.querySelectorAll('a[href]');
+
+            for (const a of links) {
+                const url = new URL(a.href, location.href);
+                const key = slug(url.href);
+
+                if (
+                    tags[key] &&
+                    url.href.startsWith(new URL('tags/', root).href)
+                ) {
+                    return key;
+                }
+            }
+
+            return '';
+        }
+
+        const bar = document.createElement('nav');
+
+        function link(key, label) {
+            const a = document.createElement('a');
+            a.href = key ? new URL('tags/' + key + '/', root).href : root;
+            a.textContent = label;
+            bar.append(a);
+            return a;
+        }
+
+        if (document.body.matches('.post-template')) {
+            bar.className = 'ix-crumb';
+            bar.setAttribute('aria-label', 'Breadcrumb');
+
+            link('', 'Blog');
+
+            const key = getTag(document.body);
+
+            if (key) {
+                bar.append(' / ');
+                link(key, tags[key]);
+            }
+
+            hero.prepend(bar);
+            return;
+        }
+
+        if (!document.body.matches('.home-template,.tag-template,.author-template')) return;
+
+        const grid = document.querySelector('div.wrapper.feed');
+
+        if (!grid) return;
+
+        const active = document.body.matches('.tag-template')
+            ? slug(location.href)
+            : '';
+
+        bar.className = 'ix-nav';
+        bar.setAttribute('aria-label', 'Blog topics');
+
+        const q = document.createElement('input');
+
+        q.type = 'search';
+        q.placeholder = 'Search this page';
+        q.setAttribute('aria-label', q.placeholder);
+
+        bar.append(q);
+
+        for (const [key, label] of Object.entries({
+            '': 'Latest Posts',
+            ...tags
+        })) {
+            const a = link(key, label);
+
+            if (key === active && !document.body.matches('.author-template')) {
+                a.setAttribute('aria-current', 'page');
+            }
+        }
+
+        hero.append(bar);
+
+        const cards = [...grid.querySelectorAll(':scope > article')];
+
+        const colors = [
+            ['#e3e5ff', '#5046c9'],
+            ['#ffebd6', '#b54822'],
+            ['#d6f4ea', '#08745e'],
+            ['#f9e0ee', '#a12c67'],
+            ['#dceeff', '#205daa']
+        ];
+
+        const icons = [
+            'M8 5H4v14h4M16 5h4v14h-4M8 12h8M12 8v8',
+            'M4 3h12l4 4v14H4z M8 9h5M8 13h8M8 17h6',
+            'M3 12h18M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 3q-8 9 0 18q8-9 0-18',
+            'M3 5h18v14H3z M3 5l9 8 9-8',
+            'M3 12l6 6L21 5'
+        ];
+
+        cards.forEach((card, i) => {
+            const a = card.querySelector('.feed__title a');
+
+            if (!a) return;
+
+            const key = active || getTag(card),
+                meta = card.querySelector('.feed__meta');
+
+            if (meta && tags[key]) {
+                meta.prepend(tags[key] + ' · ');
+            }
+
+            if (card.querySelector('.feed__image')) return;
+
+            const [bg, ink] = colors[i % 5],
+                art = document.createElement('div');
+
+            art.className = 'ix-art';
+            art.setAttribute('aria-hidden', 'true');
+
+            art.innerHTML = `<svg viewBox="0 0 400 225" width="100%" height="100%"><rect width="400" height="225" fill="${bg}"/><g fill="none" stroke="${ink}" opacity=".24"><circle cx="30" cy="210" r="93"/><circle cx="30" cy="210" r="110"/><circle cx="380" cy="0" r="100"/></g><g transform="rotate(${i%2?8:-8} 200 112)"><rect x="142" y="60" width="124" height="124" rx="20" fill="${ink}"/><rect x="138" y="50" width="124" height="124" rx="20" fill="white" stroke="${ink}" stroke-width="2"/><path transform="translate(164 76) scale(3)" d="${icons[i%5]}" stroke="${ink}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
+
+            card.prepend(art);
+        });
+
+        const empty = document.createElement('p');
+
+        empty.className = 'ix-empty';
+        empty.hidden = true;
+        empty.textContent = 'No matching posts on this page.';
+        empty.setAttribute('role', 'status');
+
+        grid.append(empty);
+
+        q.addEventListener('input', () => {
+            const term = q.value.trim().toLowerCase();
+
+            grid.classList.toggle('ix-filter', !!term);
+
+            cards.forEach(c => {
+                c.hidden = !c.textContent.toLowerCase().includes(term);
+            });
+
+            empty.hidden = cards.some(c => !c.hidden);
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();</script><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/catalog.css"><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/form-template.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fillvisa.com/templates/assets/css/site-navbar.css"></head><body class="author-template"><header class="fv-site-header js-header"><nav class="fv-site-nav" aria-label="Main navigation"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/templates/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><ul class="fv-site-links fv-site-links--desktop"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul><button class="fv-site-toggle" type="button" aria-label="Open menu" aria-controls="fv-site-drawer" aria-expanded="false" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav><dialog id="fv-site-drawer" class="fv-site-drawer" aria-label="Navigation menu"><div class="fv-site-drawer-head"><a class="fv-site-brand" href="https://fillvisa.com/" aria-label="Fillvisa home"><img src="https://fillvisa.com/templates/assets/svg/fillvisa-logo.svg" alt="Fillvisa" width="96" height="26"></a><button class="fv-site-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><nav aria-label="Mobile navigation"><ul class="fv-site-links"><li><a href="https://www.fillvisa.com/guides/">Guides</a></li><li><a href="https://www.fillvisa.com/templates">Templates</a></li><li><a href="https://fillvisa.com/blog/">Blog</a></li><li><a href="https://fillvisa.com/my-guides/">My Guides</a></li><li><a href="https://plus.fillvisa.com/">Plus</a></li><li><a class="fv-site-create" href="https://fillvisa.com/form/">Create</a></li></ul></nav></dialog></header><script defer="defer" src="https://fillvisa.com/templates/assets/js/site-navbar.js"></script><main class="page page--author"><div class="hero hero--noimage"><header class="hero__content hero__content--centered"><div class="wrapper"><img src="https://fillvisa.com/templates/media/website/junaid.png" loading="lazy" height="744" width="695" class="page--author__avatar" alt="Junaid Khan"><div><h1>Junaid Khan <sup>(1)</sup></h1><div class="page__desc"><p>Founder of Fillvisa</p></div><div class="page--author__website"><a href="https://www.linkedin.com/in/junaid-kh/" target="_blank" rel="nofollow noreferrer noopener" class="btn btn--icon"><span>Visit website</span> <svg height="18" width="18" aria-hidden="true"><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#website"/></svg></a></div></div></div></header></div><div class="wrapper feed"><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><time datetime="2026-12-14T15:53" class="feed__date">December 14, 2026</time></div><h2 class="feed__title"><a href="https://fillvisa.com/templates/dummy/">Dummy</a></h2></header><p></p></div></article></div></main><footer class="footer"><div class="wrapper"><div class="footer__copyright"><p>Fillvisa</p></div><div class="footer__social"><a href="https://x.com/fillvisa" aria-label="X"><svg><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#twitter"/></svg></a></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://fillvisa.com/templates/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://fillvisa.com/templates/assets/js/scripts.min.js?v&#x3D;ffcbea6c02c8178d10092962b235a5b0"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'overlay',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
         for (var i = 0; i < images.length; i++) {
             if (images[i].complete) {
                 images[i].classList.add('is-loaded');
