@@ -61,3 +61,12 @@
 @media (max-width: 480px) {
   .fv-catalog__grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
+
+/* Search and language filter controls. */
+.fv-catalog-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(180px,.4fr); gap:8px 16px; margin-bottom:24px; }
+.fv-catalog-controls__search { grid-column:1/-1; }
+.fv-catalog-controls label { display:block; margin-bottom:8px; font-size:14px; font-weight:600; }
+.fv-catalog-controls input,.fv-catalog-controls select { width:100%; min-width:0; margin:0; padding:12px; border:1px solid var(--light); border-radius:8px; background:var(--page-bg); color:var(--text-color); font:inherit; }
+#template-status { grid-column:1/-1; margin:0; color:var(--gray); font-size:14px; }
+.fv-catalog [hidden] { display:none !important; }
+@media(max-width:480px){ .fv-catalog-controls { grid-template-columns:1fr; } }
