@@ -3,7 +3,7 @@
     <title>Fillvisa Templates</title>
     <link href="https://fillvisa.com/templates/feed.xml" rel="self" />
     <link href="https://fillvisa.com/templates" />
-    <updated>2026-12-15T21:48:54+05:30</updated>
+    <updated>2026-12-16T10:57:13+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
@@ -16,6 +16,7 @@
         </author>
         <link href="https://fillvisa.com/templates/g-28-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/g-28-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T21:45:55+05:30</updated>
@@ -61,6 +62,7 @@
         </author>
         <link href="https://fillvisa.com/templates/g-1650-ach-payment-authorization-form/"/>
         <id>https://fillvisa.com/templates/g-1650-ach-payment-authorization-form/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T21:42:45+05:30</updated>
@@ -104,6 +106,7 @@
         </author>
         <link href="https://fillvisa.com/templates/g-1450-credit-card-payment-form/"/>
         <id>https://fillvisa.com/templates/g-1450-credit-card-payment-form/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T21:36:04+05:30</updated>
@@ -147,6 +150,7 @@
         </author>
         <link href="https://fillvisa.com/templates/i-907-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/i-907-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:15:56+05:30</updated>
@@ -192,6 +196,7 @@
         </author>
         <link href="https://fillvisa.com/templates/g-1145-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/g-1145-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:14:25+05:30</updated>
@@ -237,6 +242,7 @@
         </author>
         <link href="https://fillvisa.com/templates/ar-11-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/ar-11-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:13:23+05:30</updated>
@@ -282,6 +288,7 @@
         </author>
         <link href="https://fillvisa.com/templates/i-912-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/i-912-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:09:44+05:30</updated>
@@ -327,6 +334,7 @@
         </author>
         <link href="https://fillvisa.com/templates/i-140-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/i-140-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:08:17+05:30</updated>
@@ -372,6 +380,7 @@
         </author>
         <link href="https://fillvisa.com/templates/i-129-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/i-129-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:03:37+05:30</updated>
@@ -417,6 +426,7 @@
         </author>
         <link href="https://fillvisa.com/templates/i-90-client-intake-questionnaire/"/>
         <id>https://fillvisa.com/templates/i-90-client-intake-questionnaire/</id>
+            <category term="English"/>
             <category term="Client Intake"/>
 
         <updated>2026-12-15T19:00:48+05:30</updated>
